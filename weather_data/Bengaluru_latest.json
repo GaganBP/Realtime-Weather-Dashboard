@@ -6,58 +6,58 @@
     "lat": 12.9833,
     "lon": 77.5833,
     "tz_id": "Asia/Kolkata",
-    "localtime_epoch": 1797885510,
-    "localtime": "2026-12-22 02:08"
+    "localtime_epoch": 1797906556,
+    "localtime": "2026-12-22 07:59"
   },
   "current": {
-    "last_updated_epoch": 1797885000,
-    "last_updated": "2026-12-22 02:00",
-    "temp_c": 17.6,
-    "temp_f": 63.6,
-    "is_day": 0,
+    "last_updated_epoch": 1797905700,
+    "last_updated": "2026-12-22 07:45",
+    "temp_c": 18.1,
+    "temp_f": 64.6,
+    "is_day": 1,
     "condition": {
-      "text": "Mist",
-      "icon": "//cdn.weatherapi.com/weather/64x64/night/143.png",
-      "code": 1030
+      "text": "Smoky haze",
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/149.png",
+      "code": 1036
     },
-    "wind_mph": 4.3,
-    "wind_kph": 6.8,
+    "wind_mph": 4.5,
+    "wind_kph": 7.2,
     "wind_degree": 95,
     "wind_dir": "E",
-    "pressure_mb": 1015.0,
-    "pressure_in": 29.99,
+    "pressure_mb": 1017.0,
+    "pressure_in": 30.02,
     "precip_mm": 0.0,
     "precip_in": 0.0,
-    "humidity": 89,
-    "cloud": 83,
-    "feelslike_c": 18.1,
-    "feelslike_f": 64.6,
-    "windchill_c": 17.6,
-    "windchill_f": 63.6,
-    "heatindex_c": 17.6,
-    "heatindex_f": 63.6,
-    "dewpoint_c": 15.7,
-    "dewpoint_f": 60.2,
-    "vis_km": 4.7,
-    "vis_miles": 2.0,
-    "uv": 0.0,
-    "gust_mph": 7.4,
-    "gust_kph": 12.0,
+    "humidity": 81,
+    "cloud": 77,
+    "feelslike_c": 18.3,
+    "feelslike_f": 64.9,
+    "windchill_c": 18.1,
+    "windchill_f": 64.6,
+    "heatindex_c": 18.1,
+    "heatindex_f": 64.6,
+    "dewpoint_c": 14.9,
+    "dewpoint_f": 58.8,
+    "vis_km": 4.9,
+    "vis_miles": 3.0,
+    "uv": 0.3,
+    "gust_mph": 9.9,
+    "gust_kph": 15.9,
     "will_it_rain": 0,
-    "chance_of_rain": 25,
+    "chance_of_rain": 20,
     "will_it_snow": 0,
     "chance_of_snow": 0,
-    "wetbulb_c": 16.4,
-    "wetbulb_f": 61.5,
+    "wetbulb_c": 16.1,
+    "wetbulb_f": 61.0,
     "air_quality": {
-      "co": 375.0,
-      "no2": 11.8,
-      "o3": 79.0,
-      "so2": 12.9,
-      "pm2_5": 49.2,
-      "pm10": 54.2,
-      "us-epa-index": 3,
-      "gb-defra-index": 6
+      "co": 732.0,
+      "no2": 22.1,
+      "o3": 68.0,
+      "so2": 19.5,
+      "pm2_5": 67.8,
+      "pm10": 72.9,
+      "us-epa-index": 4,
+      "gb-defra-index": 9
     }
   },
   "forecast": {
@@ -102,8 +102,8 @@
           "sunset": "05:59 PM",
           "moon_phase": "Full Moon",
           "moon_illumination": 99,
-          "is_moon_up": 1,
-          "is_sun_up": 0
+          "is_moon_up": 0,
+          "is_sun_up": 1
         },
         "hour": [
           {
@@ -1156,8 +1156,8 @@
           "sunset": "05:59 PM",
           "moon_phase": "Full Moon",
           "moon_illumination": 100,
-          "is_moon_up": 1,
-          "is_sun_up": 0
+          "is_moon_up": 0,
+          "is_sun_up": 1
         },
         "hour": [
           {
@@ -2210,8 +2210,8 @@
           "sunset": "06:00 PM",
           "moon_phase": "Full Moon",
           "moon_illumination": 98,
-          "is_moon_up": 1,
-          "is_sun_up": 0
+          "is_moon_up": 0,
+          "is_sun_up": 1
         },
         "hour": [
           {
