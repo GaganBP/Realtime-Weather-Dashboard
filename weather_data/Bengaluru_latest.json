@@ -6,56 +6,56 @@
     "lat": 12.9833,
     "lon": 77.5833,
     "tz_id": "Asia/Kolkata",
-    "localtime_epoch": 1798674158,
-    "localtime": "2026-12-31 05:12"
+    "localtime_epoch": 1798680650,
+    "localtime": "2026-12-31 07:00"
   },
   "current": {
-    "last_updated_epoch": 1798673400,
-    "last_updated": "2026-12-31 05:00",
-    "temp_c": 18.8,
-    "temp_f": 65.8,
-    "is_day": 0,
+    "last_updated_epoch": 1798679700,
+    "last_updated": "2026-12-31 06:45",
+    "temp_c": 18.9,
+    "temp_f": 66.1,
+    "is_day": 1,
     "condition": {
-      "text": "Partly Cloudy",
-      "icon": "//cdn.weatherapi.com/weather/64x64/night/116.png",
-      "code": 1003
+      "text": "Cloudy",
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/119.png",
+      "code": 1006
     },
-    "wind_mph": 6.5,
-    "wind_kph": 10.4,
-    "wind_degree": 85,
+    "wind_mph": 6.0,
+    "wind_kph": 9.7,
+    "wind_degree": 86,
     "wind_dir": "E",
-    "pressure_mb": 1016.0,
-    "pressure_in": 29.99,
+    "pressure_mb": 1017.0,
+    "pressure_in": 30.02,
     "precip_mm": 0.0,
     "precip_in": 0.0,
-    "humidity": 92,
-    "cloud": 55,
-    "feelslike_c": 19.3,
-    "feelslike_f": 66.7,
-    "windchill_c": 18.8,
-    "windchill_f": 65.8,
-    "heatindex_c": 18.8,
-    "heatindex_f": 65.8,
-    "dewpoint_c": 17.4,
-    "dewpoint_f": 63.4,
+    "humidity": 89,
+    "cloud": 74,
+    "feelslike_c": 19.5,
+    "feelslike_f": 67.1,
+    "windchill_c": 18.9,
+    "windchill_f": 66.1,
+    "heatindex_c": 18.9,
+    "heatindex_f": 66.1,
+    "dewpoint_c": 17.1,
+    "dewpoint_f": 62.9,
     "vis_km": 10.0,
     "vis_miles": 6.0,
     "uv": 0.0,
-    "gust_mph": 12.1,
-    "gust_kph": 19.4,
+    "gust_mph": 11.9,
+    "gust_kph": 19.1,
     "will_it_rain": 0,
-    "chance_of_rain": 21,
+    "chance_of_rain": 23,
     "will_it_snow": 0,
     "chance_of_snow": 0,
-    "wetbulb_c": 17.9,
-    "wetbulb_f": 64.2,
+    "wetbulb_c": 17.8,
+    "wetbulb_f": 64.0,
     "air_quality": {
-      "co": 244.0,
-      "no2": 5.5,
-      "o3": 56.0,
-      "so2": 8.8,
-      "pm2_5": 6.4,
-      "pm10": 7.9,
+      "co": 393.0,
+      "no2": 7.5,
+      "o3": 52.0,
+      "so2": 8.9,
+      "pm2_5": 7.4,
+      "pm10": 8.8,
       "us-epa-index": 1,
       "gb-defra-index": 1
     }
@@ -103,7 +103,7 @@
           "moon_phase": "Last Quarter",
           "moon_illumination": 40,
           "is_moon_up": 1,
-          "is_sun_up": 0
+          "is_sun_up": 1
         },
         "hour": [
           {
@@ -363,10 +363,10 @@
             "time": "2026-12-31 06:00",
             "temp_c": 18.9,
             "temp_f": 66.1,
-            "is_day": 0,
+            "is_day": 1,
             "condition": {
               "text": "Cloudy",
-              "icon": "//cdn.weatherapi.com/weather/64x64/night/119.png",
+              "icon": "//cdn.weatherapi.com/weather/64x64/day/119.png",
               "code": 1006
             },
             "wind_mph": 6.0,
@@ -396,7 +396,7 @@
             "vis_miles": 6.0,
             "gust_mph": 11.9,
             "gust_kph": 19.1,
-            "uv": 0,
+            "uv": 0.0,
             "wetbulb_c": 17.8,
             "wetbulb_f": 64.0
           },
@@ -1157,7 +1157,7 @@
           "moon_phase": "Waning Crescent",
           "moon_illumination": 30,
           "is_moon_up": 1,
-          "is_sun_up": 0
+          "is_sun_up": 1
         },
         "hour": [
           {
@@ -2211,7 +2211,7 @@
           "moon_phase": "Waning Crescent",
           "moon_illumination": 21,
           "is_moon_up": 1,
-          "is_sun_up": 0
+          "is_sun_up": 1
         },
         "hour": [
           {
